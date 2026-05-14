@@ -89,6 +89,7 @@
     {
         "name": "browse",
         "repo": "https://github.com/sugarlabs/browse-activity.git",
+        "branch": "v203.2",
         "clean_stamp": 1
     },
     {
