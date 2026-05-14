@@ -93,47 +93,47 @@
     },
     {
         "name": "write",
-        "repo": "https://github.com/godiard/write-activity.git",
+        "repo": "https://github.com/sugarlabs/write-activity.git",
         "clean_stamp": 1
     },
     {
         "name": "chat",
-        "repo": "https://github.com/walterbender/chat.git",
+        "repo": "https://github.com/sugarlabs/chat.git",
         "clean_stamp": 1
     },
     {
         "name": "read",
-        "repo": "https://github.com/godiard/read-activity.git",
+        "repo": "https://github.com/sugarlabs/read-activity.git",
         "clean_stamp": 1
     },
     {
         "name": "log",
-        "repo": "https://github.com/ignaciouy/log.git",
+        "repo": "https://github.com/sugarlabs/log-activity.git",
         "clean_stamp": 1
     },
     {
         "name": "terminal",
-        "repo": "https://github.com/godiard/terminal-activity.git",
+        "repo": "https://github.com/sugarlabs/terminal-activity.git",
         "clean_stamp": 1
     },
     {
         "name": "pippy",
-        "repo": "https://github.com/walterbender/Pippy.git",
+        "repo": "https://github.com/sugarlabs/Pippy.git",
         "clean_stamp": 1
     },
     {
         "name": "imageviewer",
-        "repo": "https://github.com/godiard/imageviewer-activity.git",
+        "repo": "https://github.com/sugarlabs/imageviewer-activity.git",
         "clean_stamp": 1
     },
     {
         "name": "jukebox",
-        "repo": "https://github.com/godiard/jukebox-activity.git",
+        "repo": "https://github.com/sugarlabs/jukebox-activity.git",
         "clean_stamp": 1
     },
     {
         "name": "turtleart",
-        "repo": "https://github.com/walterbender/turtleart.git",
+        "repo": "https://github.com/sugarlabs/turtleart-activity.git",
         "clean_stamp": 1
     },
     {
